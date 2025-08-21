@@ -1,0 +1,455 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Jack\\source\\repos\\Hotel-Management\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F926072C-7397-485D-A7DD-DDBE49A1777E}|System\\System.csproj|C:\\Users\\Jack\\source\\repos\\Hotel-Management\\system\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F926072C-7397-485D-A7DD-DDBE49A1777E}|System\\System.csproj|solutionrelative:system\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F926072C-7397-485D-A7DD-DDBE49A1777E}|System\\System.csproj|c:\\users\\jack\\source\\repos\\hotel-management\\system\\dashboardfrm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F926072C-7397-485D-A7DD-DDBE49A1777E}|System\\System.csproj|solutionrelative:system\\dashboardfrm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F926072C-7397-485D-A7DD-DDBE49A1777E}|System\\System.csproj|C:\\Users\\Jack\\source\\repos\\Hotel-Management\\system\\restoinventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F926072C-7397-485D-A7DD-DDBE49A1777E}|System\\System.csproj|solutionrelative:system\\restoinventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F926072C-7397-485D-A7DD-DDBE49A1777E}|System\\System.csproj|C:\\Users\\Jack\\source\\repos\\Hotel-Management\\system\\dashboardfrm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F926072C-7397-485D-A7DD-DDBE49A1777E}|System\\System.csproj|solutionrelative:system\\dashboardfrm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F926072C-7397-485D-A7DD-DDBE49A1777E}|System\\System.csproj|C:\\Users\\Jack\\source\\repos\\Hotel-Management\\system\\reservationside.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F926072C-7397-485D-A7DD-DDBE49A1777E}|System\\System.csproj|solutionrelative:system\\reservationside.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F926072C-7397-485D-A7DD-DDBE49A1777E}|System\\System.csproj|C:\\Users\\Jack\\source\\repos\\Hotel-Management\\system\\home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F926072C-7397-485D-A7DD-DDBE49A1777E}|System\\System.csproj|solutionrelative:system\\home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F926072C-7397-485D-A7DD-DDBE49A1777E}|System\\System.csproj|C:\\Users\\Jack\\source\\repos\\Hotel-Management\\system\\reservationside.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F926072C-7397-485D-A7DD-DDBE49A1777E}|System\\System.csproj|solutionrelative:system\\reservationside.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F926072C-7397-485D-A7DD-DDBE49A1777E}|System\\System.csproj|C:\\Users\\Jack\\source\\repos\\Hotel-Management\\system\\home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F926072C-7397-485D-A7DD-DDBE49A1777E}|System\\System.csproj|solutionrelative:system\\home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F926072C-7397-485D-A7DD-DDBE49A1777E}|System\\System.csproj|C:\\Users\\Jack\\source\\repos\\Hotel-Management\\system\\reservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F926072C-7397-485D-A7DD-DDBE49A1777E}|System\\System.csproj|solutionrelative:system\\reservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F926072C-7397-485D-A7DD-DDBE49A1777E}|System\\System.csproj|C:\\Users\\Jack\\source\\repos\\Hotel-Management\\system\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F926072C-7397-485D-A7DD-DDBE49A1777E}|System\\System.csproj|solutionrelative:system\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F926072C-7397-485D-A7DD-DDBE49A1777E}|System\\System.csproj|C:\\Users\\Jack\\source\\repos\\Hotel-Management\\system\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F926072C-7397-485D-A7DD-DDBE49A1777E}|System\\System.csproj|solutionrelative:system\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F926072C-7397-485D-A7DD-DDBE49A1777E}|System\\System.csproj|C:\\Users\\Jack\\source\\repos\\Hotel-Management\\system\\reservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F926072C-7397-485D-A7DD-DDBE49A1777E}|System\\System.csproj|solutionrelative:system\\reservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F926072C-7397-485D-A7DD-DDBE49A1777E}|System\\System.csproj|C:\\Users\\Jack\\source\\repos\\Hotel-Management\\system\\restoinventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F926072C-7397-485D-A7DD-DDBE49A1777E}|System\\System.csproj|solutionrelative:system\\restoinventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F926072C-7397-485D-A7DD-DDBE49A1777E}|System\\System.csproj|C:\\Users\\Jack\\source\\repos\\Hotel-Management\\system\\additem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F926072C-7397-485D-A7DD-DDBE49A1777E}|System\\System.csproj|solutionrelative:system\\additem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F926072C-7397-485D-A7DD-DDBE49A1777E}|System\\System.csproj|C:\\Users\\Jack\\source\\repos\\Hotel-Management\\system\\editproductform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F926072C-7397-485D-A7DD-DDBE49A1777E}|System\\System.csproj|solutionrelative:system\\editproductform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F926072C-7397-485D-A7DD-DDBE49A1777E}|System\\System.csproj|C:\\Users\\Jack\\source\\repos\\Hotel-Management\\system\\resources\\home (1).png||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{F926072C-7397-485D-A7DD-DDBE49A1777E}|System\\System.csproj|solutionrelative:system\\resources\\home (1).png||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F926072C-7397-485D-A7DD-DDBE49A1777E}|System\\System.csproj|C:\\Users\\Jack\\source\\repos\\Hotel-Management\\system\\resources\\home (2).png||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{F926072C-7397-485D-A7DD-DDBE49A1777E}|System\\System.csproj|solutionrelative:system\\resources\\home (2).png||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F926072C-7397-485D-A7DD-DDBE49A1777E}|System\\System.csproj|C:\\Users\\Jack\\source\\repos\\Hotel-Management\\system\\succesrev.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F926072C-7397-485D-A7DD-DDBE49A1777E}|System\\System.csproj|solutionrelative:system\\succesrev.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F926072C-7397-485D-A7DD-DDBE49A1777E}|System\\System.csproj|C:\\Users\\Jack\\source\\repos\\Hotel-Management\\system\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F926072C-7397-485D-A7DD-DDBE49A1777E}|System\\System.csproj|solutionrelative:system\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F926072C-7397-485D-A7DD-DDBE49A1777E}|System\\System.csproj|C:\\Users\\Jack\\source\\repos\\Hotel-Management\\system\\loading.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F926072C-7397-485D-A7DD-DDBE49A1777E}|System\\System.csproj|solutionrelative:system\\loading.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F926072C-7397-485D-A7DD-DDBE49A1777E}|System\\System.csproj|C:\\Users\\Jack\\source\\repos\\Hotel-Management\\system\\laundryside.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F926072C-7397-485D-A7DD-DDBE49A1777E}|System\\System.csproj|solutionrelative:system\\laundryside.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F926072C-7397-485D-A7DD-DDBE49A1777E}|System\\System.csproj|C:\\Users\\Jack\\source\\repos\\Hotel-Management\\system\\editproductform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F926072C-7397-485D-A7DD-DDBE49A1777E}|System\\System.csproj|solutionrelative:system\\editproductform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F926072C-7397-485D-A7DD-DDBE49A1777E}|System\\System.csproj|C:\\Users\\Jack\\source\\repos\\Hotel-Management\\system\\alertsuccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F926072C-7397-485D-A7DD-DDBE49A1777E}|System\\System.csproj|solutionrelative:system\\alertsuccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F926072C-7397-485D-A7DD-DDBE49A1777E}|System\\System.csproj|C:\\Users\\Jack\\source\\repos\\Hotel-Management\\system\\admincreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F926072C-7397-485D-A7DD-DDBE49A1777E}|System\\System.csproj|solutionrelative:system\\admincreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F926072C-7397-485D-A7DD-DDBE49A1777E}|System\\System.csproj|C:\\Users\\Jack\\source\\repos\\Hotel-Management\\system\\admincreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F926072C-7397-485D-A7DD-DDBE49A1777E}|System\\System.csproj|solutionrelative:system\\admincreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F926072C-7397-485D-A7DD-DDBE49A1777E}|System\\System.csproj|C:\\Users\\Jack\\source\\repos\\Hotel-Management\\system\\additem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F926072C-7397-485D-A7DD-DDBE49A1777E}|System\\System.csproj|solutionrelative:system\\additem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F926072C-7397-485D-A7DD-DDBE49A1777E}|System\\System.csproj|C:\\Users\\Jack\\source\\repos\\Hotel-Management\\system\\addcategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F926072C-7397-485D-A7DD-DDBE49A1777E}|System\\System.csproj|solutionrelative:system\\addcategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F926072C-7397-485D-A7DD-DDBE49A1777E}|System\\System.csproj|C:\\Users\\Jack\\source\\repos\\Hotel-Management\\system\\addcategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F926072C-7397-485D-A7DD-DDBE49A1777E}|System\\System.csproj|solutionrelative:system\\addcategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Dashboardfrm.cs",
+              "DocumentMoniker": "C:\\Users\\Jack\\source\\repos\\Hotel-Management\\System\\Dashboardfrm.cs",
+              "RelativeDocumentMoniker": "System\\Dashboardfrm.cs",
+              "ToolTip": "C:\\Users\\Jack\\source\\repos\\Hotel-Management\\System\\Dashboardfrm.cs",
+              "RelativeToolTip": "System\\Dashboardfrm.cs",
+              "ViewState": "AgIAAHkAAAAAAAAAAAAUwJoAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T03:38:22.398Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ReservationSide.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Jack\\source\\repos\\Hotel-Management\\System\\ReservationSide.cs",
+              "RelativeDocumentMoniker": "System\\ReservationSide.cs",
+              "ToolTip": "C:\\Users\\rica\\source\\repos\\System\\System\\ReservationSide.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\rica\\source\\repos\\System\\System\\ReservationSide.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2025-08-21T03:38:22.4Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Dashboardfrm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Jack\\source\\repos\\Hotel-Management\\System\\Dashboardfrm.cs",
+              "RelativeDocumentMoniker": "System\\Dashboardfrm.cs",
+              "ToolTip": "C:\\Users\\Jack\\source\\repos\\Hotel-Management\\System\\Dashboardfrm.cs [Design]",
+              "RelativeToolTip": "System\\Dashboardfrm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T03:38:22.885Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RestoInventory.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Jack\\source\\repos\\Hotel-Management\\System\\RestoInventory.cs",
+              "RelativeDocumentMoniker": "System\\RestoInventory.cs",
+              "ToolTip": "C:\\Users\\rica\\source\\repos\\System\\System\\RestoInventory.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\rica\\source\\repos\\System\\System\\RestoInventory.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2025-08-21T03:38:22.929Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Home.cs",
+              "DocumentMoniker": "C:\\Users\\Jack\\source\\repos\\Hotel-Management\\System\\Home.cs",
+              "RelativeDocumentMoniker": "System\\Home.cs",
+              "ToolTip": "C:\\Users\\Jack\\source\\repos\\Hotel-Management\\System\\Home.cs",
+              "RelativeToolTip": "System\\Home.cs",
+              "ViewState": "AQIAAA4BAAAAAAAAAAAcwB4BAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2025-08-21T03:38:22.931Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Room.cs",
+              "DocumentMoniker": "C:\\Users\\Jack\\source\\repos\\Hotel-Management\\System\\Room.cs",
+              "RelativeDocumentMoniker": "System\\Room.cs",
+              "ToolTip": "C:\\Users\\Jack\\source\\repos\\Hotel-Management\\System\\Room.cs",
+              "RelativeToolTip": "System\\Room.cs",
+              "ViewState": "AQIAADcAAAAAAAAAAAAIwEYAAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2025-08-21T03:38:22.932Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Login.cs",
+              "DocumentMoniker": "C:\\Users\\Jack\\source\\repos\\Hotel-Management\\System\\Login.cs",
+              "RelativeDocumentMoniker": "System\\Login.cs",
+              "ToolTip": "C:\\Users\\Jack\\source\\repos\\Hotel-Management\\System\\Login.cs",
+              "RelativeToolTip": "System\\Login.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAA3wCgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T03:38:22.946Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Home.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Jack\\source\\repos\\Hotel-Management\\System\\Home.cs",
+              "RelativeDocumentMoniker": "System\\Home.cs",
+              "ToolTip": "C:\\Users\\rica\\source\\repos\\System\\System\\Home.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\rica\\source\\repos\\System\\System\\Home.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2025-08-21T03:38:22.177Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ReservationSide.cs",
+              "DocumentMoniker": "C:\\Users\\Jack\\source\\repos\\Hotel-Management\\System\\ReservationSide.cs",
+              "RelativeDocumentMoniker": "System\\ReservationSide.cs",
+              "ToolTip": "C:\\Users\\Jack\\source\\repos\\Hotel-Management\\System\\ReservationSide.cs",
+              "RelativeToolTip": "System\\ReservationSide.cs",
+              "ViewState": "AQIAABcAAAAAAAAAAAAQwC4AAAARAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2025-08-21T03:38:22.933Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "reservation.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Jack\\source\\repos\\Hotel-Management\\System\\reservation.cs",
+              "RelativeDocumentMoniker": "System\\reservation.cs",
+              "ToolTip": "C:\\Users\\rica\\source\\repos\\System\\System\\reservation.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\rica\\source\\repos\\System\\System\\reservation.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2025-08-21T03:38:22.935Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "reservation.cs",
+              "DocumentMoniker": "C:\\Users\\Jack\\source\\repos\\Hotel-Management\\System\\reservation.cs",
+              "RelativeDocumentMoniker": "System\\reservation.cs",
+              "ToolTip": "C:\\Users\\Jack\\source\\repos\\Hotel-Management\\System\\reservation.cs",
+              "RelativeToolTip": "System\\reservation.cs",
+              "ViewState": "AQIAAPoAAAAAAAAAAAAwwFgBAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2025-08-21T03:38:22.936Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Room.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Jack\\source\\repos\\Hotel-Management\\System\\Room.cs",
+              "RelativeDocumentMoniker": "System\\Room.cs",
+              "ToolTip": "C:\\Users\\rica\\source\\repos\\System\\System\\Room.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\rica\\source\\repos\\System\\System\\Room.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2025-08-21T03:38:22.938Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "RestoInventory.cs",
+              "DocumentMoniker": "C:\\Users\\Jack\\source\\repos\\Hotel-Management\\System\\RestoInventory.cs",
+              "RelativeDocumentMoniker": "System\\RestoInventory.cs",
+              "ToolTip": "C:\\Users\\Jack\\source\\repos\\Hotel-Management\\System\\RestoInventory.cs",
+              "RelativeToolTip": "System\\RestoInventory.cs",
+              "ViewState": "AQIAAKAAAAAAAAAAAAAqwK8AAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2025-08-21T03:38:22.939Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "EditProductForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Jack\\source\\repos\\Hotel-Management\\System\\EditProductForm.cs",
+              "RelativeDocumentMoniker": "System\\EditProductForm.cs",
+              "ToolTip": "C:\\Users\\rica\\source\\repos\\System\\System\\EditProductForm.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\rica\\source\\repos\\System\\System\\EditProductForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2025-08-21T03:38:22.94Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AddItem.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Jack\\source\\repos\\Hotel-Management\\System\\AddItem.cs",
+              "RelativeDocumentMoniker": "System\\AddItem.cs",
+              "ToolTip": "C:\\Users\\rica\\source\\repos\\System\\System\\AddItem.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\rica\\source\\repos\\System\\System\\AddItem.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2025-08-21T03:38:22.941Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "home (1).png -  [English (United States)] - PNG [32x32, 32 bit, PNG]",
+              "DocumentMoniker": "C:\\Users\\Jack\\source\\repos\\Hotel-Management\\System\\Resources\\home (1).png",
+              "RelativeDocumentMoniker": "System\\Resources\\home (1).png",
+              "ToolTip": "C:\\Users\\rica\\source\\repos\\System\\System\\Resources\\home (1).png -  [English (United States)] - PNG [32x32, 32 bit, PNG]",
+              "RelativeToolTip": "..\\..\\..\\..\\rica\\source\\repos\\System\\System\\Resources\\home (1).png -  [English (United States)] - PNG [32x32, 32 bit, PNG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2025-08-21T03:38:22.943Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "home (2).png -  [English (United States)] - PNG [32x32, 32 bit, PNG]",
+              "DocumentMoniker": "C:\\Users\\Jack\\source\\repos\\Hotel-Management\\System\\Resources\\home (2).png",
+              "RelativeDocumentMoniker": "System\\Resources\\home (2).png",
+              "ToolTip": "C:\\Users\\rica\\source\\repos\\System\\System\\Resources\\home (2).png -  [English (United States)] - PNG [32x32, 32 bit, PNG]",
+              "RelativeToolTip": "..\\..\\..\\..\\rica\\source\\repos\\System\\System\\Resources\\home (2).png -  [English (United States)] - PNG [32x32, 32 bit, PNG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2025-08-21T03:38:22.944Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Succesrev.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Jack\\source\\repos\\Hotel-Management\\System\\Succesrev.cs",
+              "RelativeDocumentMoniker": "System\\Succesrev.cs",
+              "ToolTip": "C:\\Users\\rica\\source\\repos\\System\\System\\Succesrev.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\rica\\source\\repos\\System\\System\\Succesrev.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2025-08-21T03:38:22.945Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Login.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Jack\\source\\repos\\Hotel-Management\\System\\Login.cs",
+              "RelativeDocumentMoniker": "System\\Login.cs",
+              "ToolTip": "C:\\Users\\Jack\\source\\repos\\Hotel-Management\\System\\Login.cs [Design]",
+              "RelativeToolTip": "System\\Login.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T03:38:22.947Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Loading.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Jack\\source\\repos\\Hotel-Management\\System\\Loading.cs",
+              "RelativeDocumentMoniker": "System\\Loading.cs",
+              "ToolTip": "C:\\Users\\rica\\source\\repos\\System\\System\\Loading.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\rica\\source\\repos\\System\\System\\Loading.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2025-08-21T03:38:22.949Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "laundrySide.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Jack\\source\\repos\\Hotel-Management\\System\\laundrySide.cs",
+              "RelativeDocumentMoniker": "System\\laundrySide.cs",
+              "ToolTip": "C:\\Users\\rica\\source\\repos\\System\\System\\laundrySide.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\rica\\source\\repos\\System\\System\\laundrySide.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2025-08-21T03:38:22.95Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "EditProductForm.cs",
+              "DocumentMoniker": "C:\\Users\\Jack\\source\\repos\\Hotel-Management\\System\\EditProductForm.cs",
+              "RelativeDocumentMoniker": "System\\EditProductForm.cs",
+              "ToolTip": "C:\\Users\\Jack\\source\\repos\\Hotel-Management\\System\\EditProductForm.cs",
+              "RelativeToolTip": "System\\EditProductForm.cs",
+              "ViewState": "AQIAAFcAAAAAAAAAAAAowJQAAAAUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2025-08-21T03:38:22.951Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "alertSuccess.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Jack\\source\\repos\\Hotel-Management\\System\\alertSuccess.cs",
+              "RelativeDocumentMoniker": "System\\alertSuccess.cs",
+              "ToolTip": "C:\\Users\\rica\\source\\repos\\System\\System\\alertSuccess.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\rica\\source\\repos\\System\\System\\alertSuccess.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2025-08-21T03:38:22.953Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "AdminCreate.cs",
+              "DocumentMoniker": "C:\\Users\\Jack\\source\\repos\\Hotel-Management\\System\\AdminCreate.cs",
+              "RelativeDocumentMoniker": "System\\AdminCreate.cs",
+              "ToolTip": "C:\\Users\\Jack\\source\\repos\\Hotel-Management\\System\\AdminCreate.cs",
+              "RelativeToolTip": "System\\AdminCreate.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2025-08-21T03:38:22.954Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "AdminCreate.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Jack\\source\\repos\\Hotel-Management\\System\\AdminCreate.cs",
+              "RelativeDocumentMoniker": "System\\AdminCreate.cs",
+              "ToolTip": "C:\\Users\\rica\\source\\repos\\System\\System\\AdminCreate.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\rica\\source\\repos\\System\\System\\AdminCreate.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2025-08-21T03:38:22.955Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "AddItem.cs",
+              "DocumentMoniker": "C:\\Users\\Jack\\source\\repos\\Hotel-Management\\System\\AddItem.cs",
+              "RelativeDocumentMoniker": "System\\AddItem.cs",
+              "ToolTip": "C:\\Users\\Jack\\source\\repos\\Hotel-Management\\System\\AddItem.cs",
+              "RelativeToolTip": "System\\AddItem.cs",
+              "ViewState": "AQIAAL4AAAAAAAAAAAAqwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2025-08-21T03:38:22.956Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "AddCategory.cs",
+              "DocumentMoniker": "C:\\Users\\Jack\\source\\repos\\Hotel-Management\\System\\AddCategory.cs",
+              "RelativeDocumentMoniker": "System\\AddCategory.cs",
+              "ToolTip": "C:\\Users\\Jack\\source\\repos\\Hotel-Management\\System\\AddCategory.cs",
+              "RelativeToolTip": "System\\AddCategory.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2025-08-21T03:38:22.957Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "AddCategory.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Jack\\source\\repos\\Hotel-Management\\System\\AddCategory.cs",
+              "RelativeDocumentMoniker": "System\\AddCategory.cs",
+              "ToolTip": "C:\\Users\\rica\\source\\repos\\System\\System\\AddCategory.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\rica\\source\\repos\\System\\System\\AddCategory.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2025-08-21T03:38:22.959Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

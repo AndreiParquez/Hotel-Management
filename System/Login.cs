@@ -14,7 +14,7 @@ namespace System
 {
     public partial class Login : Form
     {
-        private string connectionString = "Server=localhost;Database=db_parquez;Uid=root;Pwd=;";
+        private string connectionString = "Server=localhost;Database=db_parquez;Uid=root;Pwd=b;";
 
         public Login()
         {
